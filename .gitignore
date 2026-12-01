@@ -1,0 +1,15 @@
+node_modules/
+frontend/.next/
+frontend/out/
+backend/.venv/
+backend/build/
+backend/dist/
+backend/workspace_data*.json
+backend/library_assets/
+__pycache__/
+backend/knowledge.db*
+backend/.ocr-tmp/
+.DS_Store
+*.pyc
+.env.local
+*.tsbuildinfo
